@@ -53,3 +53,15 @@
   outline: none;
   border-color: #2563eb;
 }
+
+.text-node-label {
+  width: 100%;
+}
+
+.text-node-textarea {
+  resize: none;
+  overflow: hidden;
+  min-height: 48px;
+  line-height: 1.4;
+  font-family: inherit;
+}
