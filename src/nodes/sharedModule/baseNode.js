@@ -1,4 +1,5 @@
 import { Handle, Position } from "reactflow";
+import "../../styles/baseNode.css";
 
 export const BaseNode = ({
   id,
@@ -11,14 +12,10 @@ export const BaseNode = ({
 }) => {
   return (
     <div
+      className="base-node"
       style={{
         width,
         minHeight: height,
-        border: "1px solid black",
-        borderRadius: "8px",
-        padding: "10px",
-        background: "white",
-        position: "relative",
       }}
     >
       {/* Input Handles */}
@@ -35,10 +32,10 @@ export const BaseNode = ({
       ))}
 
       {/* Title */}
-      <div style={{ fontWeight: "bold", marginBottom: "10px" }}>{title}</div>
+      <div className="node-header">{title}</div>
 
       {/* Node Content */}
-      <div>{children}</div>
+      <div className="node-body">{children}</div>
 
       {/* Output Handles */}
       {outputs.map((handle, index) => (
