@@ -23,12 +23,12 @@ export const SubmitButton = () => {
 
       alert(
         `Pipeline Summary
+        
+        Number of Nodes : ${data.num_nodes}
 
-Number of Nodes : ${data.num_nodes}
+        Number of Edges : ${data.num_edges}
 
-Number of Edges : ${data.num_edges}
-
-Pipeline is DAG : ${data.is_dag ? "Yes ✅" : "No ❌"}`,
+        Pipeline is DAG : ${data.is_dag ? "Yes ✅" : "No ❌"}`,
       );
     } catch (error) {
       console.error(error);
